@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<title>Claude 用量</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="card">
+  <div class="titlebar">
+    <div class="titlebar-drag">
+      <span class="dot"></span>
+      <span class="title">Claude 用量</span>
+    </div>
+    <div class="titlebar-actions">
+      <button id="refreshBtn" title="重新整理">&#8635;</button>
+      <button id="closeBtn" title="關閉">&times;</button>
+    </div>
+  </div>
+
+  <div id="content" class="content">
+    <div class="row block-cost">
+      <span class="label">目前區間費用（估算）</span>
+      <span id="blockCost" class="value">--</span>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <div class="progress-meta">
+        <span id="timeRemaining">--</span>
+        <span id="burnRate">--</span>
+      </div>
+    </div>
+
+    <div class="row">
+      <span class="label">Token 用量</span>
+      <span id="tokenCount" class="value small">--</span>
+    </div>
+
+    <div class="row">
+      <span class="label">今日總費用（估算）</span>
+      <span id="dailyCost" class="value small">--</span>
+    </div>
+
+    <div id="emptyState" class="empty-state hidden">目前沒有作用中的 session</div>
+    <div id="errorState" class="error-state hidden"></div>
+
+    <div class="disclaimer">依本機對話紀錄換算 API 定價估算，非官方帳戶額度百分比</div>
+  </div>
+
+  <div class="footer">
+    <span id="updatedAt">更新中…</span>
+  </div>
+</div>
+
+<script src="renderer.js"></script>
+</body>
+</html>

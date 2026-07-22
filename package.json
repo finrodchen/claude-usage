@@ -1,0 +1,25 @@
+{
+  "name": "claude-usage",
+  "version": "1.0.0",
+  "description": "A small always-on-top desktop widget that shows real-time Claude Code usage (cost, tokens, burn rate) parsed from your local session logs via ccusage.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "electron",
+    "desktop-widget",
+    "ccusage",
+    "usage-monitor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "ccusage": "^20.0.18",
+    "electron": "^43.1.1",
+    "electron-store": "^8.2.0"
+  }
+}
