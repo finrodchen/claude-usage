@@ -14,7 +14,7 @@ Built with Electron + [ccusage](https://github.com/ccusage/ccusage).
 
 ## Screenshot
 
-*(add a screenshot here)*
+![Claude Usage Widget screenshot](screenshot.png)
 
 ## Prerequisites
 
