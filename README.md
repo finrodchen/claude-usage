@@ -25,7 +25,7 @@ Built with Electron + [ccusage](https://github.com/ccusage/ccusage).
 ## Install & Run
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/finrodchen/claude-usage.git
 cd claude-usage
 npm install
 npm start
